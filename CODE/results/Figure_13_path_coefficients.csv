@@ -1,0 +1,7 @@
+Path,Coefficient,p_value,Significance_Mark
+a1 (Load -> Clustering Coefficient),-0.44,< .001,***
+a2 (Load -> Characteristic Path Length),+0.58,< .001,***
+"b1 (Clustering Coefficient -> RSS | Load, L)",+0.39,0.000,**
+"b2 (Characteristic Path Length -> RSS | Load, C)",-0.36,0.000,**
+"c (Load -> RSS, total)",-0.55,< .001,***
+"c' (Load -> RSS, direct, controlling for M1, M2)",-0.17,< .05,ns

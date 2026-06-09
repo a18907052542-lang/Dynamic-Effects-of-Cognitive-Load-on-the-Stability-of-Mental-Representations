@@ -1,0 +1,5 @@
+Variable,Clustering Coefficient C,Characteristic Path Length L,Small-World Index σ,RSS
+1. Clustering Coefficient C,—,—,—,—
+2. Characteristic Path Length L,-0.56***,—,—,—
+3. Small-World Index σ,+0.72***,-0.76***,—,—
+4. RSS,+0.65***,-0.63***,+0.69***,—

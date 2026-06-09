@@ -1,0 +1,16 @@
+channel,roi,index
+Fp1,Frontal,0
+Fp2,Frontal,1
+F3,Frontal,9
+F4,Frontal,13
+Fz,Frontal,11
+F7,Frontal,7
+F8,Frontal,15
+P3,Parietal,49
+P4,Parietal,53
+Pz,Parietal,51
+P7,Parietal,47
+P8,Parietal,55
+O1,Occipital,61
+O2,Occipital,63
+Oz,Occipital,62

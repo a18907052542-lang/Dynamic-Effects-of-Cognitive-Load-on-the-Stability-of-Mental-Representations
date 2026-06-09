@@ -1,0 +1,4 @@
+Behavioral_Index,Low_Load_Mean,Low_Load_SD,Medium_Load_Mean,Medium_Load_SD,High_Load_Mean,High_Load_SD,F,df1,df2,p,eta2_p,Mauchly_p,GG_epsilon
+Accuracy (%),95.63,2.81,87.34,5.27,76.28,7.64,99.72,2,62,< .001,0.763,0.000,0.784
+Reaction Time (ms),438.52,61.34,546.17,74.86,637.41,89.52,83.98,2,62,< .001,0.730,1.000,0.846
+NASA-TLX Overall Score,32.40,8.20,51.70,10.30,68.90,11.60,179.25,2,62,< .001,0.853,0.000,0.982

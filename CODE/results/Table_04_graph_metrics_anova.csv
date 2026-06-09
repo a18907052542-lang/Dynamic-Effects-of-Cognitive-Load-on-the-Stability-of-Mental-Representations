@@ -1,0 +1,6 @@
+Topology_Metric,Low_Load,Medium_Load,High_Load,F_value,df1,df2,p_value,eta2_partial,GG_epsilon
+Clustering Coefficient C,0.487 ± 0.058,0.453 ± 0.063,0.412 ± 0.071,18.98,2,62,< .001,0.380,0.930
+Characteristic Path Length L,2.140 ± 0.260,2.380 ± 0.310,2.670 ± 0.340,28.89,2,62,< .001,0.482,0.908
+Modularity Q,0.412 ± 0.054,0.448 ± 0.058,0.487 ± 0.061,19.78,2,62,< .001,0.390,0.951
+Global Efficiency E_glob,0.532 ± 0.048,0.497 ± 0.052,0.461 ± 0.052,29.47,2,62,< .001,0.487,0.977
+Small-World Index σ,2.310 ± 0.340,1.980 ± 0.290,1.720 ± 0.370,28.79,2,62,< .001,0.482,0.988
